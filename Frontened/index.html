@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="data:,">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LingualLink Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1> LingualLink Translator</h1>
+
+    <!-- Input Text -->
+    <label for="inputText">Enter Text</label>
+    <textarea
+        id="inputText"
+        placeholder="Enter text to translate..."
+        maxlength="5000"
+    ></textarea>
+
+    <!-- Source Language -->
+    <label for="sourceLanguage">Source Language</label>
+    <select id="sourceLanguage">
+        <option value="en">English</option>
+        <option value="hi">Hindi</option>
+        <option value="fr">French</option>
+        <option value="es">Spanish</option>
+        <option value="de">German</option>
+    </select>
+
+    <!-- Target Language -->
+    <label for="targetLanguage">Target Language</label>
+    <select id="targetLanguage">
+        <option value="fr">French</option>
+        <option value="en">English</option>
+        <option value="hi">Hindi</option>
+        <option value="es">Spanish</option>
+        <option value="de">German</option>
+    </select>
+
+    <!-- Translate Button -->
+    <button id="translateBtn" onclick="translateText()">
+        Translate
+    </button>
+
+    <!-- Output Box -->
+    <div class="output-section">
+        <h3>Translated Text</h3>
+        <textarea
+            id="translatedText"
+            readonly
+            placeholder="Your translation will appear here..."
+        ></textarea>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="action-buttons">
+        <button id="copyBtn" onclick="copyText()">📋 Copy</button>
+        <button id="speakBtn" onclick="speakText()">🔊 Speak</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
